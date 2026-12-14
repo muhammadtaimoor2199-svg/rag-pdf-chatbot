@@ -5,7 +5,7 @@ import re
 import time
 from typing import Any
 
-import fitz
+import pymupdf as fitz
 import faiss
 import numpy as np
 import streamlit as st
